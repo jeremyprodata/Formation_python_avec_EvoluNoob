@@ -1,0 +1,91 @@
+Note_video3_prmier_prgm
+
+
+
+
+Vidéo 3: Variables 
+
+
+0. Intro
+=> Nous allons abaorder la notion la plus importante de tt langage de programmation
+=> C'est la question du stockage des données avec la notion des variables 
+#OK
+
+
+1. Qu'est-ce qu'une variables ? 
+=> Def: C'est une données qui va pouvoir varier 
+=> On va la stocker dans un nom qui va permettre de l'dentifier 
+=> Ensuite l'interpreteur python va l'associer à une adresse en mémoire 
+=> Python étant un langage de haut niveau, on aura pas a se soucier de comment gérer la mémoire 
+=> On va juste manipuler des nom pour nommer nos espace de données, pour y stocker des chose à l'interieur, 
+faire des testes dessus etc...
+#OK
+
+
+
+2. Python utilise un typage dynamique 
+=> Ca veut dire que lorssqu'on va déclarer notre variable, on aura pas besoin d'indiquer le type
+de donné qu'on accepte dans cette case mémoire 
+#OK
+
+
+
+3. Règles lorsqu'on nomme une variable en python 
+=> règle 1: commence pas une lettre ou un underscore (_) 
+=> règle 2: ne doit pas contenir de caractère speciaux (è, ê, $, etc...) 
+(peut utiliser des underscore (_) et trait d'union)
+=> règle 3: ne doit pas contenir d'espaces
+#OK
+
+
+4. Les types standars: 
+=> Entier num (int)
+=> nombre flotant (float)
+=> chaine de carc (str)
+=> booléen (bool)
+=> et autres (listes, dico, tuples, etc...)
+#OKEY
+
+
+
+
+5. voire fichier: 2_1_variables.py
+
+
+
+
+### FINI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

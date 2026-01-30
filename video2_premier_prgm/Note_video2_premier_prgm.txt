@@ -1,0 +1,61 @@
+Note_video2_premier_prgm
+
+
+
+
+Vidéo 2: Coder premier programme 
+
+
+
+
+1. Apprendre à définir l'encodage Utf-8 
+=> Je dois en début de chaque script python spécifer l'encodeage suivant, 
+afin que mon script prenne en charge tous les carctères du monde entier: 
+		> #coding:utf-8
+=> Meme si en python 3, par défaut c'est de l'utf-8
+#OK
+
+2. Testons de lancer notre premier script python dans le terminal 
+=> Il faut se placer dans le dossier dans lequel ce trouve notre script python
+puis il faut taper la commande suivante: 
+- Syntaxe: 
+		> python nom_du_script_pyton.py 
+#OK
+
+
+		
+3. Nettoyer toutes les sortie de mon terminal
+=> taper la commande suivante 
+		> cls 
+#OK
+
+
+4. Voire le script: 1_1_affichage_texte_brut.py 
+#OK
+
+
+### FINI 
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,127 @@
+Note_video1_intro
+
+
+
+
+
+Vidéo 1: Introduction 
+
+
+
+
+
+1. Petite présentation de python
+=> C'est un langage qui à la base a été concu pour automatiser certaine taches répétitive contraignante
+afin de laisser faire des traitements plus ou moins complexe par une machine plutot que de devoir les faires à la main. 
+=> C'est un langage qui à connu une grosse évolution depuis ca création 
+#OK
+
+
+
+
+
+
+
+
+
+2. Quelque avantage de python
+
+=> C'est un langage qui est gratuit
+#OK
+
+=> C'est un langage qui tourne sur licence libre
+-> ca veut dire qu'on peut: 
+- analyser le code du projet python, 
+- on peut le modifier, 
+- le distribuer à qui on veut, 
+- contribuer au projet pour l'améliorer 
+- et on peut également en avoir une utilisation commercial. 
+#OK
+
+=> C'est un langage de programmation qui est tres accéssible, 
+idéal comme 1er langage de programmation, 
+#OK
+
+=> C'est un langage de haut niveau 
+#OK
+
+=> C'est un langage portable
+- On aura qu'un seul et meme projet à développer quelque soit notre OS 
+- pas de modification du programme pour le faire tourner sur un autre OS 
+#OK
+
+=> Python tient sa portabilité au fait qu'il s'agit d'un langage interprété et pas d'un langage compilé comme le C et le C++ 
+-> Dans le cas des langages compilés
+- On a nos fichier dans lesquels ont a programmé
+- on a d'une autre part un compilateur qui est un autre prgm tres complexes et puissant
+- le compilateur va transformer notre programme en lagage machine composé de 0 et de 1 (langage binaire)
+- une fois le programme complilé en langage machine ca va tres vite
+-> Le langage interprété quand à lui 
+- il va lire notre programme à la volée et il va interpré nos instruction une par une 
+- ce qui fait le lange intérpré est moins performant 
+- l'interpréteur est indentique quelque soit le 0S 
+#OK
+
+
+
+
+
+
+
+
+
+3. Limite du lange python 
+=> Du fait que c'est un langage interprété, il est moins performant qu'un langage compilé 
+#OK
+
+
+
+
+
+
+
+
+
+
+
+
+4. Dans quel domaine utiliser python 
+=> Du fait que Python est un tourné vers une licence libre, il est ouvert vers l'extérieure 
+=> Python est utilisé partout 
+=> Avec python on peut: 
+- automatiser des taches sur notre système 
+- faire de la programmation système 
+- faire de l'administration réseau, du coup on peut créer des sites web 
+- faire des calculs graphique 
+- faire des calculs scientifique 
+- on peut créer des jeux vidéo 
+#OK
+
+
+
+
+
+5. Installation de mon environnement de travail 
+=> J'ai un éditeur de texte qui est VSCode 
+=> J'ai installé l'interpréteur python dans mon système windows 
+=> On va travailler sur des fichier .py (des scripts python) 
+=> J'ai créer mon environnement virtuel sur VScode pour la formation
+#OK
+
+
+
+
+
+
+
+
+### FINI 
+
+
+
+
+
+
+
+
+
